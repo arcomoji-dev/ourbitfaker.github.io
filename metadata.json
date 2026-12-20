@@ -1,0 +1,6 @@
+{
+  "name": "کارت ساز سود Ourbit",
+  "description": "ساخت و ویرایش سریع کارت سود و زیان معاملات فیوچرز با فونت و چیدمان دقیق مشابه قالب اصلی، مناسب موبایل اندروید.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
